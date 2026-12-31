@@ -6,7 +6,7 @@ I originally thought that, since PCA has its own encoder and decoder, we could w
 
 ## Fashion-MNIST
 
-![Six Fashion-MNIST test images above the ordinary PCA, PCA start and random start reconstructions](results/fashion-saved/reconstructions.png)
+![Six Fashion-MNIST test images above the ordinary PCA, PCA start and random start reconstructions](results/fashion-fixed/reconstructions.png)
 
 | Saved test results | Mean squared error per pixel |
 | --- | ---: |
@@ -14,7 +14,7 @@ I originally thought that, since PCA has its own encoder and decoder, we could w
 | PCA start with correction | 0.018981 |
 | Random start with correction | 0.032539 |
 
-The original notebook ran the test cells before the last training cell. These [saved scores](results/fashion-saved/test_mse.csv) and the [later validation curve](results/fashion-saved/validation.png) may come from different runs. [Execution order](results/fashion-saved/run-notes.txt)
+The original notebook ran the test cells before the last training cell. These [saved scores](results/fashion-fixed/test_mse.csv) and the [later validation curve](results/fashion-saved/validation.png) may come from different runs. [Execution order](results/fashion-fixed/run-notes.txt)
 
 
 ## Digits
