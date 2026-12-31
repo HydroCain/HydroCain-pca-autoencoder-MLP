@@ -1,0 +1,22 @@
+{
+  "dataset": "digits",
+  "openml_id": null,
+  "train_encoder": false,
+  "train_linear_decoder": false,
+  "train_size": 1078,
+  "validation_size": 359,
+  "test_size": 360,
+  "seed": 42,
+  "code_size": 12,
+  "hidden_size": 64,
+  "epochs": 80,
+  "batch_size": 64,
+  "learning_rate": 1.0,
+  "python": "3.12.16",
+  "packages": {
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8",
+    "scikit-learn": "1.8.0",
+    "pandas": "2.2.3"
+  }
+}

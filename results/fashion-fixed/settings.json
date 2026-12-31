@@ -1,0 +1,22 @@
+{
+  "dataset": "fashion",
+  "openml_id": 40996,
+  "train_encoder": false,
+  "train_linear_decoder": false,
+  "train_size": 10000,
+  "validation_size": 10000,
+  "test_size": 10000,
+  "seed": 42,
+  "code_size": 12,
+  "hidden_size": 64,
+  "epochs": 100,
+  "batch_size": 64,
+  "learning_rate": 1.0,
+  "python": "3.14.6",
+  "packages": {
+    "numpy": "2.4.6",
+    "matplotlib": "3.11.0",
+    "scikit-learn": "1.9.0",
+    "pandas": "3.0.3"
+  }
+}

@@ -1,0 +1,6 @@
+model,test_mse
+Ordinary PCA,0.022718462725242947
+PCA start,0.018980799992343794
+Random start,0.032538912652980326
+"PCA start, correction off",0.022718462725242947
+"PCA start, correction on",0.018980799992343794
